@@ -20,8 +20,8 @@ Source: Naukri.com via Kaggle (PromptCloudHQ)
 Records: 22,000 | Period: 2016–2018
 
 ## Dashboard Preview
-![Page 1](dashboard/Page1_Market_Overview.png)
-![Page 2](dashboard/Page2_Jobs_Skills_Analysis.png)
+![Page 1](dashboard/Page1_Market_Overview.png.png)
+![Page 2](dashboard/Page2_Jobs_Skills_Analysis.png.png)
 
 ## Author
 Dnyaneshwar | B.E. Computer Science | 2026
